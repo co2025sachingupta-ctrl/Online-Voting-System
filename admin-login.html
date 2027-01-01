@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="votingApp">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Login - VoteHub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="node_modules/angular/angular.min.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/admin-login.js"></script>
+</head>
+
+<body ng-controller="adminLoginController">
+
+    <div class="register-container">
+
+        <div class="register-card">
+
+            <h1>VoteHub</h1>
+            <h2>Admin Login</h2>
+
+            <form name="adminForm" ng-submit="adminLogin()">
+
+                <label>Username</label>
+
+                <input type="text"
+                       ng-model="admin.username"
+                       placeholder="Enter username"
+                       required>
+
+                <label>Password</label>
+
+                <input type="password"
+                       ng-model="admin.password"
+                       placeholder="Enter password"
+                       required>
+
+                <button type="submit"
+                        ng-disabled="adminForm.$invalid">
+                    Admin Login
+                </button>
+
+            </form>
+
+            <p><a href="index.html">Back to Home</a></p>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

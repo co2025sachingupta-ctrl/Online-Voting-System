@@ -1,0 +1,79 @@
+<html lang="en" ng-app="votingApp">
+        <title>Admin Panel - VoteHub</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+<script src="node_modules/angular/angular.min.js"></script>
+<script src="js/app.js"></script>
+<script src="js/admin.js"></script>
+<body ng-controller="adminController">
+    <nav class="navbar">
+
+    <div class="logo">
+        <h2>VoteHub Admin</h2>
+    </div>
+
+    <div class="nav-actions">
+
+    <a href="index.html" class="vote-btn">
+        Home
+    </a>
+
+    <button class="logout-btn" ng-click="adminLogout()">
+        Logout
+    </button>
+
+</div>
+
+</nav>
+
+<section class="result-section">
+
+    <h1>Admin Dashboard</h1>
+
+    <h2>Total Students: {{ totalStudents }}</h2>
+
+    <h2>Total Votes: {{ totalVotes }}</h2>
+
+    <h2>Registered Students</h2>
+
+<div class="table-container">
+
+    <table class="student-table">
+
+        <thead>
+            <tr>
+                <th>Sr. No.</th>
+                <th>Name</th>
+                <th>Student ID</th>
+                <th>Email</th>
+                <th>Voting Status</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr ng-repeat="user in users">
+
+                <td>{{ $index + 1 }}</td>
+                <td>{{ user.name }}</td>
+                <td>{{ user.studentId }}</td>
+                <td>{{ user.email }}</td>
+
+                <td>
+                    {{ user.hasVoted ? '✅ Voted' : '❌ Not Voted' }}
+                </td>
+
+            </tr>
+        </tbody>
+
+    </table>
+
+</div>
+
+<button class="reset-btn" ng-click="resetElection()">
+    Reset Election
+</button>
+</section>
+</body>
+</html>

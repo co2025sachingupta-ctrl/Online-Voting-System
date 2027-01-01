@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="votingApp">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Election Results - VoteHub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="node_modules/angular/angular.min.js"></script>
+    <script src="node_modules/chart.js/dist/chart.umd.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/result.js"></script>
+</head>
+
+<body ng-controller="resultController">
+
+    <!-- Navbar -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <h2>VoteHub</h2>
+        </div>
+
+        <a href="voting.html" class="vote-btn">
+            Back to Dashboard
+        </a>
+         <button class="logout-btn" ng-click="logout()">
+            Logout
+        </button>
+
+    </nav>
+
+    <!-- Result Section -->
+
+    <section class="result-section">
+
+        <h1>Election Results</h1>
+
+        <h2>Total Votes: {{ totalVotes }}</h2>
+
+        <!-- Candidate Results -->
+
+        <div class="result-container">
+
+           <div class="result-card"
+     ng-repeat="candidate in candidates"
+     ng-class="{'winner-card': candidate.votes === maxVotes && totalVotes > 0}">
+                <img ng-src="{{ candidate.image }}"
+                     alt="{{ candidate.name }}">
+
+                <h2>{{ candidate.name }}</h2>
+
+                <h3>{{ candidate.party }}</h3>
+
+                <p>Votes: {{ candidate.votes }}</p>
+
+                <p>Percentage: {{ candidate.percentage }}%</p>
+
+                <!-- Progress Bar -->
+
+                <div class="progress-bar">
+
+                    <div class="progress-fill"
+                         ng-style="{'width': candidate.percentage + '%'}">
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Charts Section -->
+
+        <div class="charts-container">
+
+            <div class="chart-card">
+
+                <h2>Vote Comparison</h2>
+
+                <canvas id="barChart"></canvas>
+
+            </div>
+
+            <div class="chart-card">
+
+                <h2>Vote Distribution</h2>
+
+                <canvas id="doughnutChart"></canvas>
+
+            </div>
+
+        </div>
+
+        <p ng-show="totalVotes === 0">
+            No votes have been cast yet.
+        </p>
+
+    </section>
+    <h2>Total Votes: {{ totalvotes }}</h2>
+    <!-- Leading Candidate -->
+
+<div class="winner-box" ng-if="leaders.length === 1">
+
+    <h2>🏆 Leading Candidate</h2>
+
+    <h1>{{ leaders[0].name }}</h1>
+
+    <h3>{{ leaders[0].party }}</h3>
+
+    <p>Total Votes: {{ leaders[0].votes }}</p>
+
+    <p>Vote Percentage: {{ leaders[0].percentage }}%</p>
+
+</div>
+
+<!-- Tie Result -->
+
+<div class="tie-box" ng-if="leaders.length > 1">
+
+    <h2>🤝 Election Tie</h2>
+
+    <div ng-repeat="leader in leaders">
+
+        <h3>{{ leader.name }} - {{ leader.votes }} Votes</h3>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

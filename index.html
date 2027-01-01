@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="votingApp">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Voting App</title>
+    
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+<script src="node_modules/angular/angular.min.js"></script>
+<script src="js/app.js"> </script>
+</head>
+
+<body ng-controller="mainController">
+
+    <!-- <h1>{{ message }}</h1> -->
+
+    <header>
+        <nav class="navbar">
+          <div class="logo">
+            <h2> VoteHub</h2>
+          </div>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#rules">Voting Rules</a></li>
+
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html" class ="register-btn">Register</a></li>
+
+            <li><a href="admin-login.html">Admin Login</a></li>
+          </ul>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Your vote, <span>Your Voice.</span></h1>
+            <p>
+                Participate in your college elections
+                and choose your next student leader.
+            </p>
+
+        <div class="hero-buttens">
+            <a href="login.html" class="vote-btn">Vote Now</a>
+            <a href="register.html" class="signup-btn">Register Now</a>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <img src="images/voting.png" alt="Online Voting">
+    </div>
+
+    </section>
+   <section class="features" id="about">
+
+    <h2>Why Choose VoteHub?</h2>
+
+    <div class="features-container">
+
+        <div class="feature-card"
+             ng-repeat="feature in features">
+
+            <div class="feature-icon">
+                {{ feature.icon }}
+            </div>
+
+            <h3>{{ feature.title }}</h3>
+
+            <p>{{ feature.description }}</p>
+
+        </div>
+
+    </div>
+
+</section>
+<section class="how-it-works">
+    <h2>How It Works</h2>
+
+    <div class="steps-container">
+
+        <div class="step-card" ng-repeat="step in steps">
+
+            <div class="step-number">
+                {{ $index + 1 }}
+            </div>
+
+            <h3>{{ step.title }}</h3>
+            <p>{{ step.description }}</p>
+
+        </div>
+    </div>
+</section>
+<section class="voting-rules" id="rules">
+    <h2>Voting Rules</h2>
+    <button ng-click="toggleRules()">
+        {{ showRules ? 'Hide Rules' : 'View Rules'}}
+    </button>
+    <div class="rules-box" ng-show="showRules">
+        <ul>
+             <li>Only registered students can vote.</li>
+            <li>Each student can vote only once.</li>
+            <li>Use your own student ID.</li>
+            <li>Votes cannot be changed after submission.</li>
+            <li>Voting is allowed during the election period.</li>
+        </ul>
+    </div>
+</section>
+<footer class ="footer">
+    <h2>VoteHub</h2>
+
+    <p>Your Vote , Your Voice.</p>
+       <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="#about">About</a>
+        <a href="#rules">Voting Rules</a>
+        <a href="login.html">Login</a>
+    </div>
+    <hr>
+        <p>© 2026 VoteHub. All Rights Reserved.</p>
+    <p>Developed by Sachin Gupta ,66.</p>
+</footer>
+
+</body>
+</html>

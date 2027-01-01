@@ -1,0 +1,701 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F8FAFC;
+    color: #0f172a;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0,1);
+}
+
+.logo {
+    color: blue;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap : 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000;
+    font-size: 16px;
+    font-weight: 300;
+    transition: 0.3s;
+}
+.nav-links a:hover{
+    color:#2563EB;
+}
+
+.nav-links .register-btn{
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.nav-links .register-btn:hover {
+    background-color: #1D4ED8;
+    color: white;
+}
+
+.hero {
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    min-height: 80vh;
+    padding: 40px 8%;
+}
+
+.hero-content{
+    width: 50%;
+}
+.hero-content h1 {
+    font-size: 60px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero-content span {
+    color: #2563eb;
+}
+.hero-content p {
+    font-size: 18px;
+    color: #64748B;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+
+}
+.vote-btn,
+.signup-btn{
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.vote-btn{
+    background-color: #2563eb;
+    color: white;
+}
+.signup-btn{
+    border: #1d4eb8;
+    color: #2563EB;
+    background-color: transparent;
+    /* transform: translateY(-4px); */
+}
+.vote-btn:hover {
+    background-color: #1D4ED8;
+    transform: translateY(-4px);
+}
+
+.signup-btn:hover {
+    background-color: #2563EB;
+    color: white;
+}
+.hero-image {
+    width: 45%;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+}
+.features {
+    padding: 80px 8%;
+    text-align: center;
+    background-color: white;
+}
+
+.features h2 {
+    font-size: 36px;
+    margin-bottom: 50px;
+    color: #1d47aa;
+}
+
+.features-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    background-color: #F8FAFC;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+}
+
+.feature-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    color: #2563EB;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #64748B;
+    line-height: 1.6;
+}
+.hero-image {
+    width: 45%;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+.how-it-works {
+    padding: 80px 8%;
+    text-align: center;
+    background-color: #F8FAFC;
+}
+.how-it-work h2{
+    font-size: 36px;
+    color: #0f172a;
+    margin-bottom: 50px;
+}
+.steps-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+.step-card{
+    background-color: white;
+    padding: 35px 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+.step-card:hover{
+    transform: translateY(-8px);
+}
+.step-number {
+    width: 60px;
+    height: 60px;
+    background-color: #2563EB;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+.step-card h3 {
+    font-size: 21px;
+    color: #0F172A;
+    margin-bottom: 12px;
+}
+
+.step-card p {
+    font-size: 16px;
+    color: #64748B;
+    line-height: 1.6;
+}
+.voting-rules {
+    padding: 80px 8%;
+    text-align: center;
+    background-color: white;
+}
+
+.voting-rules h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+.voting-rules button {
+    background-color: #2563EB;
+    color: white;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.voting-rules button:hover {
+    background-color: #1D4ED8;
+}
+
+.rules-box {
+    max-width: 650px;
+    margin: 30px auto;
+    background-color: #F8FAFC;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: left;
+    color: #0F172A;
+}
+
+.rules-box li {
+    margin-bottom: 15px;
+    line-height: 1.6;
+    color: #334155;
+}
+.footer {
+    background-color: #0F172A;
+    color: white;
+    text-align: center;
+    padding: 40px 8%;
+}
+
+.footer h2 {
+    color: #60A5FA;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    color: #CBD5E1;
+    margin: 10px 0;
+    font-size: 15px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #60A5FA;
+}
+
+.footer hr {
+    border: none;
+    height: 1px;
+    background-color: #334155;
+    margin: 25px 0;
+}
+.register-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #F1F5F9;
+    padding: 40px 20px;
+}
+.register-card {
+    background-color: white;
+    width: 100%;
+    max-width: 480px;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+}
+
+.register-card h1 {
+    text-align: center;
+    color: #2563EB;
+    margin-bottom: 10px;
+}
+
+.register-card h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #0F172A;
+}
+.register-card label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #334155;
+}
+
+.register-card input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+.register-card input:focus {
+    outline: none;
+    border-color: #2563EB;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.15);
+}
+.register-card button {
+    width: 100%;
+    padding: 14px;
+    background-color: #2563EB;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.register-card button:hover:not(:disabled) {
+    background-color: #1D4ED8;
+    transform: translateY(-2px);
+}
+
+.register-card button:disabled {
+    background-color: #94A3B8;
+    cursor: not-allowed;
+}
+.register-card p {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.register-card a {
+    color: #2563EB;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-card a:hover {
+    text-decoration: underline;
+}
+.logout-btn {
+    background-color: #EF4444;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.logout-btn:hover {
+    background-color: #DC2626;
+    transform: translateY(-2px);
+}
+.voting-section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.voting-section h1 {
+    font-size: 38px;
+    color: #0F172A;
+    margin-bottom: 15px;
+}
+
+.voting-section > p {
+    color: #64748B;
+    font-size: 18px;
+    margin-bottom: 45px;
+}
+.candidate-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+.candidate-card {
+    background-color: white;
+    padding: 35px 25px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.candidate-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(37,99,235,0.2);
+}
+
+.candidate-card h2 {
+    color: #0F172A;
+    margin-bottom: 10px;
+}
+
+.candidate-card h3 {
+    color: #64748B;
+    font-size: 16px;
+    margin-bottom: 15px;
+}.candidate-card img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 50%;
+    border: 4px solid #2563EB;
+    margin-bottom: 20px;
+}
+
+.candidate-symbol {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.cast-vote-btn {
+    width: 100%;
+    background-color: #2563EB;
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cast-vote-btn:hover:not(:disabled) {
+    background-color: #1D4ED8;
+    transform: scale(1.03);
+}
+
+.cast-vote-btn:disabled {
+    background-color: #94A3B8;
+    cursor: not-allowed;
+}
+.vote-success {
+    background-color: #DCFCE7;
+    color: #166534;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.vote-success p {
+    margin: 12px 0;
+}
+
+.result-btn {
+    display: inline-block;
+    background-color: #16A34A;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.result-btn:hover {
+    background-color: #15803D;
+}
+.result-section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.result-section h1 {
+    font-size: 38px;
+    color: #0F172A;
+    margin-bottom: 20px;
+}
+
+.result-section > h2 {
+    color: #2563EB;
+    margin-bottom: 40px;
+}
+
+.result-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+.result-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.result-card:hover {
+    transform: translateY(-8px);
+}
+
+.result-card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top;
+    border: 4px solid #2563EB;
+    margin-bottom: 15px;
+}
+
+.result-card h2 {
+    margin-bottom: 10px;
+}
+
+.result-card h3 {
+    color: #64748B;
+    margin-bottom: 15px;
+}
+
+.result-card p {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}.progress-bar {
+    width: 100%;
+    height: 14px;
+    background-color: #E2E8F0;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #2563EB, #60A5FA);
+    border-radius: 20px;
+    transition: width 0.8s ease;
+}
+.charts-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.chart-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    min-width: 0;
+}
+
+.chart-card h2 {
+    margin-bottom: 25px;
+    color: #0F172A;
+}
+
+.chart-card canvas {
+    max-width: 100%;
+    max-height: 350px;
+}
+.winner-box {
+    background: linear-gradient(135deg, #FEF3C7, #FDE68A);
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 40px;
+    border: 2px solid #F59E0B;
+}
+
+.winner-box h2 {
+    color: #92400E;
+    margin-bottom: 15px;
+}
+
+.winner-box h1 {
+    color: #78350F;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.winner-box h3 {
+    color: #92400E;
+    margin-bottom: 15px;
+}
+
+.winner-box p {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 8px;
+    color: #78350F;
+}
+
+.winner-card {
+    border: 3px solid #F59E0B;
+    box-shadow: 0 5px 25px rgba(245,158,11,0.3);
+}
+
+.tie-box {
+    background-color: #E0E7FF;
+    border: 2px solid #6366F1;
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 40px;
+}
+
+.tie-box h2 {
+    color: #4338CA;
+    margin-bottom: 15px;
+}
+
+.tie-box h3 {
+    margin: 10px;
+    color: #312E81;
+}
+.table-container {
+    overflow-x: auto;
+    margin-top: 30px;
+}
+
+.student-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.student-table th {
+    background-color: #2563EB;
+    color: white;
+    padding: 16px;
+}
+
+.student-table td {
+    padding: 15px;
+    border-bottom: 1px solid #E2E8F0;
+    text-align: center;
+}
+
+.student-table tr:hover {
+    background-color: #EFF6FF;
+}
+
+.reset-btn {
+    margin-top: 30px;
+    background-color: #EF4444;
+    color: white;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.reset-btn:hover {
+    background-color: #DC2626;
+}
